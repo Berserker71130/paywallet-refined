@@ -2,12 +2,11 @@ import { useAccounts } from "../context/AccountProvider";
 import {
   LuSettings,
   LuCirclePlus, // Fixed: renamed from LuPlusCircle
-  LuWallet,
   LuLogOut,
   LuRefreshCw,
   LuCircleAlert, // Fixed: renamed from LuAlertCircle
 } from "react-icons/lu";
-import { AccountCard, LogOutItem } from "../components/AccountCards";
+import { AccountCard } from "../components/AccountCards";
 import { useState } from "react";
 
 const SettingsPage = () => {
